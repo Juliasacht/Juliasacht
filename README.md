@@ -52,4 +52,4 @@ Sistema web construído com Node.js, Express, EJS e MySQL, contemplando autentic
 
 ## Contato
 
-[LinkedIn](www.linkedin.com/in/juliasacht/)
+[LinkedIn](https://www.linkedin.com/in/juliasacht/)
