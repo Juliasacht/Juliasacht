@@ -29,7 +29,7 @@ Minhas principais contribuições:
 
 Aplicação responsiva com React e TypeScript para exibição, busca e filtragem de produtos, consumo de APIs externas e gerenciamento de favoritos no navegador.
 
-[Ver código](https://github.com/Juliasacht/Site-de-Produtos-Vitrine-Geral) • [Ver aplicação](https://interdisciplinar-final-sigma.vercel.app/)
+[Ver código](https://github.com/Juliasacht/Site-de-Produtos-Vitrine-Geral)
 
 ### API de Clínica Médica
 
